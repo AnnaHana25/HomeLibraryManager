@@ -60,7 +60,3 @@ cl /EHsc /std:c++17 /I. HomeLibraryManager.cpp sqlite3.obj /Fe:library.exe
 - Loan dates use UTC time.
 - Non-Latin letters may not display or save correctly in the Windows console.
  
-## AI use
- 
-The `createTables` function was written with AI help. Claude (Anthropic) helped with input checks, error messages, code comments, documentation and this README.
- 
