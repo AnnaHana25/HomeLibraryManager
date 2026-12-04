@@ -73,7 +73,6 @@ bool bookIsLent(int id) {
 }
 
 // Creates the tables if they do not exist yet
-//Used AI
 void createTables() {
     runSql("PRAGMA foreign_keys = ON;");  
     runSql(R"(
@@ -93,7 +92,6 @@ void createTables() {
         );
     )");
 }
-// End used AI
 //  Menu actions
 
 void addBook() {
